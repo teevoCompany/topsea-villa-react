@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@200;300;400;500;600&family=Geist:wght@300;400;500;600&display=swap');
+
+@theme {
+  --color-ts-dark:      #0C0B09;
+  --color-ts-dark2:     #1A1815;
+  --color-ts-stone:     #2C2A26;
+  --color-ts-muted:     #78746E;
+  --color-ts-light:     #F5F2EE;
+  --color-ts-white:     #FAFAF9;
+  --color-ts-gold:      #C9A96E;
+  --color-ts-gold2:     #E8D5A3;
+  --color-ts-teal:      #3D7A6F;
+
+  --font-serif:  "Cormorant Garamond", Georgia, serif;
+  --font-sans:   "Inter", system-ui, sans-serif;
+  --font-display: "Geist", system-ui, sans-serif;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background-color: var(--color-ts-white);
+    color: var(--color-ts-dark);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+}
+
+
+/* ── Glassmorphism ──────────────────────── */
+.glass {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+}
+
+.glass-gold {
+  background: rgba(201,169,110,0.1);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(201,169,110,0.2);
+}
+
+/* ── Gradient border pill ───────────────── */
+.border-pill {
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.05);
+}
+
+
+
+/* ── Subtle grid overlay ────────────────── */
+.grid-overlay {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+}
+
